@@ -1,0 +1,26 @@
+{
+  "name": "nutcracker-snowbound-bastion",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Щелкунчик: Снежный Рубеж — рождественский тактический Tower Defense про снег (Terricon Valley Hackathon)",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --port 4173 --strictPort",
+    "typecheck": "tsc --noEmit",
+    "check:i18n": "node scripts/check-i18n.mjs",
+    "check:size": "node scripts/check-bundle-size.mjs",
+    "test:rules": "node --test scripts/test-rules.mjs",
+    "verify": "npm run typecheck && npm run check:i18n && npm run test:rules && npm run build && npm run check:size"
+  },
+  "devDependencies": {
+    "@types/three": "^0.187.0",
+    "playwright": "^1.65.2",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.11"
+  },
+  "dependencies": {
+    "three": "^0.187.0"
+  }
+}

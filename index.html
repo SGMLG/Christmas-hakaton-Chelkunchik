@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover"
+    />
+    <title>Щелкунчик: Снежный Рубеж — Terricon Valley</title>
+    <link rel="icon" href="data:," />
+    <link rel="preload" href="./fonts/Rubik.ttf" as="font" type="font/ttf" crossorigin />
+    <link rel="preload" href="./video/menu-bg-poster.jpg" as="image" fetchpriority="high" />
+    <style>
+      @font-face {
+        font-family: 'RubikGame';
+        src: url('./fonts/Rubik.ttf') format('truetype');
+        font-weight: 400 800;
+        font-style: normal;
+        font-display: swap;
+      }
+
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+      }
+
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+        width: 100%;
+        height: 100dvh;
+        background: radial-gradient(circle at top, #0d2a24 0%, #061412 100%);
+        color: #f8f3e6;
+        font-family: 'RubikGame', system-ui, -apple-system, sans-serif;
+        overflow: hidden;
+        overscroll-behavior: none;
+        -webkit-user-select: none;
+        user-select: none;
+        -webkit-touch-callout: none;
+      }
+
+      #game-root {
+        position: fixed;
+        inset: 0;
+        width: 100vw;
+        height: 100dvh;
+        overflow: hidden;
+      }
+
+      #game-root canvas {
+        width: 100%;
+        height: 100%;
+        display: block;
+        touch-action: none;
+        outline: none;
+      }
+
+      #ui-root {
+        position: fixed;
+        inset: 0;
+        pointer-events: none;
+        z-index: 10;
+      }
+    </style>
+  </head>
+  <body>
+    <main id="game-root" aria-label="Nutcracker Snowbound Bastion Game"></main>
+    <div id="ui-root"></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
